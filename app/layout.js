@@ -1,5 +1,6 @@
 import "./globals.css";
 import Link from "next/link";
+import Script from "next/script";
 import { Bricolage_Grotesque, Manrope } from "next/font/google";
 import { SITE, wa } from "../lib/site";
 const head = Bricolage_Grotesque({ subsets: ["latin"], variable: "--f-head" });
@@ -27,6 +28,14 @@ export default function Root({ children }) {
           <p>{SITE.name} is a remote web studio serving businesses across the UAE.</p>
           <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         </div></footer>
+        <Script id="muro-live-chat" strategy="afterInteractive">
+          {`(function(w,d,s,o){
+            w.MuroChat=o;w[o]=w[o]||function(){(w[o].q=w[o].q||[]).push(arguments)};
+            var j=d.createElement(s);j.async=1;j.src='https://muro.chat/widget.js';
+            d.getElementsByTagName('head')[0].appendChild(j);
+          })(window,document,'script','muro');
+          muro('init',{widgetId:'wgt_fixleadsstudioco_6b3yw8'});`}
+        </Script>
       </body>
     </html>
   );
