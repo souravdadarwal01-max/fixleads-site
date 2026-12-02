@@ -48,6 +48,14 @@ gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}');`
           </Script>
         </>
       ) : null}
+        <Script id="muro-live-chat" strategy="afterInteractive">
+          {`(function(w,d,s,o){
+            w.MuroChat=o;w[o]=w[o]||function(){(w[o].q=w[o].q||[]).push(arguments)};
+            var j=d.createElement(s);j.async=1;j.src='https://muro.chat/widget.js';
+            d.getElementsByTagName('head')[0].appendChild(j);
+          })(window,document,'script','muro');
+          muro('init',{widgetId:'wgt_fixleadsstudioco_6b3yw8'});`}
+        </Script>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
         <div className="topline">
           <div className="wrap topline-inner">
