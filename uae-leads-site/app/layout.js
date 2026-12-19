@@ -43,19 +43,10 @@ export default function Root({ children }) {
 function gtag(){window.dataLayer.push(arguments);}
 window.gtag = gtag;
 gtag('js', new Date());
-gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}');`
-            }
+gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}');`}
           </Script>
         </>
       ) : null}
-        <Script id="muro-live-chat" strategy="afterInteractive">
-          {`(function(w,d,s,o){
-            w.MuroChat=o;w[o]=w[o]||function(){(w[o].q=w[o].q||[]).push(arguments)};
-            var j=d.createElement(s);j.async=1;j.src='https://muro.chat/widget.js';
-            d.getElementsByTagName('head')[0].appendChild(j);
-          })(window,document,'script','muro');
-          muro('init',{widgetId:'wgt_fixleadsstudioco_6b3yw8'});`}
-        </Script>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
         <div className="topline">
           <div className="wrap topline-inner">
@@ -113,22 +104,12 @@ gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}');`
             <div>
               <h2 className="footer-heading">Explore</h2>
               <ul className="footer-links">
-                <li><Link href="/">Home</Link></li>
-                <li><Link href="/industries">All industries</Link></li>
-                <li><Link href="/work">Concept portfolio</Link></li>
-                <li><Link href="/how-it-works">How it works</Link></li>
-                <li><Link href="/pricing">Website packages</Link></li>
-                <li><Link href="/blog">Guides & insights</Link></li>
-                <li><Link href="/faq">FAQs</Link></li>
-                <li><Link href="/about">About FixLeads Studio</Link></li>
-                <li><Link href="/contact">Contact & quote</Link></li>
+                <li><Link href="/">Home</Link></li><li><Link href="/industries">All industries</Link></li><li><Link href="/work">Concept portfolio</Link></li><li><Link href="/how-it-works">How it works</Link></li><li><Link href="/pricing">Website packages</Link></li><li><Link href="/blog">Guides & insights</Link></li><li><Link href="/faq">FAQs</Link></li><li><Link href="/about">About FixLeads Studio</Link></li><li><Link href="/contact">Contact & quote</Link></li>
               </ul>
             </div>
             <div>
               <h2 className="footer-heading">Industries</h2>
-              <ul className="footer-links">
-                {NICHES.map((n) => <li key={n.slug}><Link href={`/niches/${n.slug}`}>{n.name}</Link></li>)}
-              </ul>
+              <ul className="footer-links">{NICHES.map((n) => <li key={n.slug}><Link href={`/niches/${n.slug}`}>{n.name}</Link></li>)}</ul>
             </div>
             <div>
               <h2 className="footer-heading">Contact</h2>
