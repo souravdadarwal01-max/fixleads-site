@@ -440,3 +440,25 @@ html{scroll-padding-top:110px}
 .home-photo-card:hover .home-photo-link{background:#fff;color:#102b55;border-color:#fff}
 .home-photo-link span{font-size:1rem;transition:transform .2s}
 .home-photo-card:hover .home-photo-link span{transform:translate(3px,-2px)}
+
+
+/* Floating WhatsApp: consistent bottom-right placement after removing Muro. */
+.floating-whatsapp {
+  right: 24px;
+  bottom: 24px;
+  z-index: 70;
+  width: 56px;
+  height: 56px;
+}
+.floating-whatsapp svg {
+  width: 30px;
+  height: 30px;
+}
+@media (max-width: 600px) {
+  .floating-whatsapp {
+    right: 16px;
+    bottom: calc(20px + env(safe-area-inset-bottom));
+    width: 56px;
+    height: 56px;
+  }
+}
