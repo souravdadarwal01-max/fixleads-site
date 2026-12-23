@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SITE, wa } from "../../../lib/site";
 const title = "Cleaning Company Website in Dubai: Pages, Quotes & Local SEO";
 const description = "A practical website and local SEO guide for Dubai cleaning companies: deep cleaning, move-out, villa, sofa and office service pages.";
-const image = "/cleaning-company-website-uae.svg";
+const image = SITE.url + "/cleaning-company-website-uae.svg";
 const url = SITE.url + "/blog/cleaning-company-website-uae";
 const faqs = [
  ["What pages should a cleaning company website have?", "Start with the services the team actually provides, such as deep cleaning, move-in or move-out cleaning, villa and apartment cleaning, sofa and carpet cleaning, and office cleaning. Give each priority service a useful page when its process, inclusions or customer questions differ."],

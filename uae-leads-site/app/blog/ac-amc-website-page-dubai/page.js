@@ -3,7 +3,7 @@ import { SITE, wa } from "../../../lib/site";
 
 const title = "AC Annual Maintenance Contract Website Pages in Dubai: What to Explain Before Customers Enquire";
 const description = "A practical guide to an AC AMC website page in Dubai: explain covered units, maintenance visits, exclusions, quote factors and how customers request a plan."
-const image = "/ac-amc-website-page-dubai.svg";
+const image = SITE.url + "/ac-amc-website-page-dubai.svg";
 const url = SITE.url + "/blog/ac-amc-website-page-dubai";
 const faqs = [
   ["What should an AC annual maintenance contract page include?", "Explain the equipment and services covered, planned visit frequency, how breakdown calls are handled, exclusions, service areas, quote requirements and the next step. Only list items that are part of the actual plan."],
