@@ -26,6 +26,7 @@ const staticPages = [
   "/blog/website-enquiry-follow-up-uae",
   "/blog/arabic-english-website-design-uae",
   "/blog/ac-amc-website-page-dubai",
+  "/blog/cleaning-company-website-uae",
   "/industries",
   "/pricing",
   "/how-it-works",

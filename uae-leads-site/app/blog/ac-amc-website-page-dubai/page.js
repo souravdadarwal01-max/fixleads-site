@@ -2,8 +2,8 @@ import Link from "next/link";
 import { SITE, wa } from "../../../lib/site";
 
 const title = "AC Annual Maintenance Contract Website Pages in Dubai: What to Explain Before Customers Enquire";
-const description = "Help Dubai AC companies explain annual maintenance contracts online with clear inclusions, visit schedules, exclusions, service coverage and quote details.";
-const image = "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1400&q=85";
+const description = "A practical guide to an AC AMC website page in Dubai: explain covered units, maintenance visits, exclusions, quote factors and how customers request a plan."
+const image = "/ac-amc-website-page-dubai.svg";
 const url = SITE.url + "/blog/ac-amc-website-page-dubai";
 const faqs = [
   ["What should an AC annual maintenance contract page include?", "Explain the equipment and services covered, planned visit frequency, how breakdown calls are handled, exclusions, service areas, quote requirements and the next step. Only list items that are part of the actual plan."],
@@ -21,7 +21,7 @@ const ld = [
     description,
     image: [image],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-23",
     author: { "@type": "Organization", name: SITE.name, url: SITE.url },
     publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
     mainEntityOfPage: { "@type": "WebPage", "@id": url }
@@ -69,13 +69,14 @@ export default function Article() {
           <p className="cap"><Link href="/">HOME</Link> · <Link href="/blog">BLOG</Link> · WEBSITE CONVERSION</p>
           <h1>{title}</h1>
           <p className="lead">{description}</p>
-          <p className="blog-meta">Published November 8, 2026 · 11 min read</p>
+          <p className="blog-meta">Published November 8, 2026 · Updated December 23, 2026</p>
           <img src={image} alt="Air-conditioning technician inspecting an indoor cooling unit" className="blog-hero-image" width="1400" height="900" fetchPriority="high" />
         </div>
       </section>
       <section className="sec">
         <div className="wrap narrow blog-article">
           <p>An annual maintenance contract (AMC) can sound straightforward to the business selling it: a customer pays for planned AC maintenance over an agreed period. For the customer, however, the important questions are more specific. Which units are covered? How many visits are included? What happens if the AC stops cooling between visits? Are parts, consumables or emergency call-outs included?</p>
+          <p><strong>Quick answer:</strong> an effective AC AMC page should make the contract easy to compare before the customer enquires. Show which units are eligible, what each planned visit includes, how breakdown calls are handled, what is excluded, which locations are covered and what information is needed for a quote.</p>
           <p>If those details are difficult to find, a visitor may postpone the enquiry or contact the company with the wrong expectations. A dedicated AMC page should explain the arrangement in plain language before asking someone to request a quote. This guide is for Dubai and UAE AC repair and maintenance companies that want their website to present annual plans clearly and collect more useful first enquiries.</p>
           <p>If you are planning the wider site, start with our <Link href="/niches/ac-maintenance">website and local SEO guide for AC maintenance companies</Link>. This article goes deeper into one high-intent page: the annual maintenance contract offer.</p>
 
@@ -130,7 +131,10 @@ export default function Article() {
           </ul>
           <p>Do not ask visitors to diagnose the fault. Let them describe the symptom in ordinary language, such as "not cooling", "water leaking" or "unusual noise". A technician can assess the cause. If you need more guidance on keeping enquiry forms short and reliable, read our <Link href="/blog/website-quote-form-conversion-uae">quote form conversion guide for UAE service businesses</Link>.</p>
 
-          <h2>7. Build the AMC page in a customer-friendly order</h2>
+          <h2>7. Help customers compare AMC plans without guessing</h2>
+          <p>If the business offers more than one contract, use a simple comparison table or stacked plan cards. Compare only details that genuinely differ: eligible equipment, scheduled visit count, routine tasks, breakdown-call terms, parts exclusions, contract duration and renewal process. Avoid vague labels such as “Basic” and “Premium” unless the differences are explained beside them.</p>
+          <p>For example, a customer should be able to tell whether a plan covers one apartment, multiple units in a villa or a commercial site—and whether a request outside the planned schedule is included. If a final price requires inspection, say so rather than presenting a misleading “from” price without its conditions.</p>
+          <h2>8. Build the AMC page in a customer-friendly order</h2>
           <p>A visitor should be able to understand the offer without reading every section. A practical page structure is:</p>
           <ol>
             <li><strong>Opening summary:</strong> who the AMC is for and the main service it covers.</li>
@@ -144,17 +148,17 @@ export default function Article() {
           </ol>
           <p>Use descriptive headings and keep the page focused on the AMC. If the business also offers one-time AC repair, duct cleaning or installation, link to those separate service pages rather than turning the AMC page into a long catalogue.</p>
 
-          <h2>8. Use an enquiry form that helps the team respond</h2>
+          <h2>9. Use an enquiry form that helps the team respond</h2>
           <p>A useful first form can ask for the customer's name, preferred contact method, service area, property type, approximate number of units and whether they want a new AMC or a renewal. Make a free-text description optional. If a photo of the indoor unit or thermostat helps with an initial conversation, make it optional and explain what the customer should photograph.</p>
           <p>Do not make every field mandatory. A visitor may not know the AC model or system type. Let them submit a basic enquiry and allow the team to clarify details later. Explain what happens after submission and test that the message reaches a monitored inbox or CRM.</p>
           <p>Offer WhatsApp as an alternative if the company can manage incoming chats. Use a pre-filled message that mentions an AMC enquiry, but let the customer edit it. A click only opens a conversation; it does not prove that the customer sent a message. Our guide to <Link href="/blog/whatsapp-quote-button-website">adding a WhatsApp quote button</Link> covers the contact experience.</p>
 
-          <h2>9. Add proof that is real and relevant</h2>
+          <h2>10. Add proof that is real and relevant</h2>
           <p>Use genuine photographs of the team's work, equipment or service process when the business has permission to publish them. Add captions that explain what the image shows. Do not present stock photos, AI images or a concept website as completed customer work.</p>
           <p>If the company has reviews or project examples, publish them accurately and with permission. Do not invent customer names, ratings, contract counts, savings or performance claims. Our <Link href="/blog/website-project-portfolio-uae">guide to building a trustworthy project portfolio</Link> explains how to present real work without overstating it.</p>
           <p>Make the business name, phone number, hours and contact routes easy to find. If the company has separate residential and commercial teams, explain how an enquiry is routed so the visitor knows what to expect.</p>
 
-          <h2>10. Keep the page technically clear</h2>
+          <h2>11. Keep the page technically clear</h2>
           <p>Give the AMC page its own descriptive title, a concise meta description and a self-referencing canonical URL. Link to it from the AC maintenance industry page and any relevant service navigation. Make sure the page is included in the XML sitemap and can be reached through ordinary HTML links.</p>
           <p>Use one clear H1 and organise the details with meaningful H2 headings. Compress the hero image, check mobile loading and make call and WhatsApp buttons easy to tap. Google's <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer">SEO Starter Guide</a> is a useful reference for clear page structure, descriptive links and content that helps visitors.</p>
           <p>Do not create a separate page for every Dubai neighbourhood if the content is essentially identical. A location page should exist only when the business can provide distinct, useful information about its coverage or service in that area. For broader local visibility, see our <Link href="/blog/local-seo-uae-service-businesses">local SEO guide for UAE service businesses</Link> and <Link href="/blog/google-business-profile-service-area-uae">Google Business Profile setup guide for service-area businesses</Link>.</p>

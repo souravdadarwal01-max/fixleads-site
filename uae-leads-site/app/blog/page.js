@@ -2,6 +2,8 @@ import Link from "next/link";
 import { SITE, wa } from "../../lib/site";
 
 const posts = [
+  { slug: "cleaning-company-website-uae", title: "Cleaning Company Website in Dubai: Pages, Quotes & Local SEO", description: "A practical website and local SEO guide for Dubai cleaning companies: deep cleaning, move-out, villa, sofa and office service pages.", category: "Website design", readTime: "12 min read", image: "/cleaning-company-website-uae.svg", imageAlt: "Editorial illustration of a clean modern home and professional cleaning tools" },
+  { slug: "ac-amc-website-page-dubai", title: "AC Annual Maintenance Contract Website Pages in Dubai: What to Explain Before Customers Enquire", description: "A practical guide to an AC AMC website page in Dubai: explain covered units, maintenance visits, exclusions, quote factors and how customers request a plan.", category: "Website conversion", readTime: "12 min read", image: "/ac-amc-website-page-dubai.svg", imageAlt: "Editorial illustration of an air-conditioning unit and maintenance airflow" },
   { slug: "google-search-console-monthly-review-uae", title: "Google Search Console for UAE Service Businesses: A Monthly SEO Review Checklist", description: "A practical monthly Google Search Console workflow for Dubai and UAE service businesses: review queries, pages, devices, CTR and SEO priorities.", category: "Analytics & SEO", readTime: "12 min read" },
   { slug: "stop-spam-website-enquiries-uae", title: "How to Stop Spam Website Enquiries Without Blocking Real Customers in the UAE", description: "Reduce bot and junk form submissions without frustrating genuine customers. A practical UAE guide to validation, honeypots, rate limits, challenges and monitoring.", category: "Website reliability", readTime: "13 min read" },
   { slug: "uae-einvoicing-small-business-checklist", title: "UAE e-Invoicing for Small Businesses: 2027 Checklist", description: "A practical UAE e-invoicing guide for service businesses: who is in scope, 2027 deadlines, accredited providers and how to prepare your invoice workflow.", category: "Business operations", readTime: "13 min read" },
@@ -83,7 +85,7 @@ export default function BlogIndex() {
     <section className="sec"><div className="wrap">
       <div className="blog-list-heading"><div><p className="cap">THE LATEST GUIDE</p><h2>Ideas you can put into practice</h2></div><p>Clear, practical reading for owners of local service businesses.</p></div>
       <div className="blog-grid">{posts.map(post => <article className="blog-card blog-featured-card" key={post.slug}>
-        <div className="blog-card-content">
+        {post.image && <img className="blog-card-thumb" src={post.image} alt={post.imageAlt || ""} width="1200" height="630" loading="lazy" />}<div className="blog-card-content">
           <p className="blog-meta">{post.category} <span>·</span> {post.readTime}</p>
           <h2><Link href={`/blog/${post.slug}`}>{post.title}</Link></h2>
           <p>{post.description}</p>

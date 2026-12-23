@@ -1,1 +1,18 @@
-{"name":"uae-home-services-leads","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"next":"^15.0.0","react":"^19.0.0","react-dom":"^19.0.0"}}
+{
+  "name": "uae-home-services-leads",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "thumbnail:ac-amc": "node scripts/generate-blog-thumbnail.mjs ac-amc",
+    "thumbnail:cleaning": "node scripts/generate-blog-thumbnail.mjs cleaning",
+    "check:blog:ac-amc": "node scripts/validate-blog-publishing.mjs ac-amc-website-page-dubai",
+    "check:blog:cleaning": "node scripts/validate-blog-publishing.mjs cleaning-company-website-uae"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
