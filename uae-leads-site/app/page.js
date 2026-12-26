@@ -38,7 +38,7 @@ export default function Home() {
             <a className="btn hero-primary" href={wa("Hi FixLeads Studio, I'd like a free consultation about growing my business.")} target="_blank" rel="noopener noreferrer">Get a free consultation <span aria-hidden="true">↗</span></a>
             <Link className="btn ghost hero-secondary" href="/work">Explore our work</Link>
           </div>
-          <div className="hero-trustline"><span><b>✓</b> India-based, remote delivery</span><span><b>✓</b> Project scope agreed clearly</span><span><b>✓</b> Growth-focused approach</span></div>
+          <div className="hero-trustline"><span><b>✓</b> India-based, remote delivery</span><span><b>✓</b> Written scope before work starts</span><span><b>✓</b> Regular progress reviews</span></div>
         </div>
         <div className="hero-visual" aria-label="Digital growth services illustration">
           <div className="visual-glow" />
@@ -61,6 +61,21 @@ export default function Home() {
       <div className="wrap intro-grid">
         <div><p className="eyebrow">A PRACTICAL GROWTH PARTNER</p><h2>Good digital work starts with understanding the business.</h2></div>
         <div className="intro-copy"><p>A website, an ad campaign or an SEO plan should solve a real business problem. We begin by understanding what you offer, who you want to reach and what success should look like.</p><p>Then we bring the right mix of design, technology, search, marketing and automation together in a clear, agreed scope.</p><a className="text-link" href={wa("Hi FixLeads Studio, I'd like to discuss my business goals and digital priorities.")} target="_blank" rel="noopener noreferrer">Discuss your goals <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section className="sec trust-commitments">
+      <div className="wrap">
+        <div className="trust-intro">
+          <div><p className="eyebrow">A MORE TRANSPARENT WAY TO WORK</p><h2>Confidence comes from knowing what happens next.</h2></div>
+          <p>Choosing a digital partner is an important decision. We make the working relationship clear before a project begins, so you know what is included, who is responsible and how progress will be reviewed.</p>
+        </div>
+        <div className="trust-commitment-grid">
+          <article><span>01</span><h3>A clear written scope</h3><p>You'll receive an agreed outline of deliverables, priorities, responsibilities and timelines before work starts.</p></article>
+          <article><span>02</span><h3>Direct, regular communication</h3><p>Questions, feedback and approvals stay part of the process—not something left until the end.</p></article>
+          <article><span>03</span><h3>Progress you can review</h3><p>We share work for review and explain what has been completed, what is pending and what comes next.</p></article>
+        </div>
+        <div className="trust-footnote"><span>Our promise: honest communication, clear expectations and no guaranteed rankings or invented results.</span><Link href="/about">Read about our approach ↗</Link></div>
       </div>
     </section>
 
