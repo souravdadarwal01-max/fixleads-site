@@ -1,20 +1,16 @@
-// EDIT THIS FILE FIRST: domain, WhatsApp number, email, prices, FAQ.
+// Central business details and WhatsApp link used throughout the website.
 export const SITE = {
   name: "FixLeads Studio",
   url: "https://fixleadsstudio.com",
-  whatsapp: "917023829009", // India country code +91, digits only
+  whatsapp: "917023829009",
   email: "hellofixleadsstudio@gmail.com",
-  plans: [
-    { name: "Launch", regularPrice: "AED 2,500", price: "AED 1,250", note: "one-time · 50% launch offer", items: ["Up to 3 pages", "Call and WhatsApp buttons", "Mobile-first build", "Basic on-page SEO"] },
-    { name: "Growth", regularPrice: "AED 5,500", price: "AED 2,750", note: "one-time · 50% launch offer", items: ["Up to 8 pages, one per service", "Local keyword research", "Schema markup and enquiry tracking", "Search Console and GA4 setup"] },
-    { name: "Care", regularPrice: "AED 699/month", price: "AED 349.50", note: "first month · then AED 699/month", items: ["Updates and technical checks", "New service or area pages", "Monthly enquiry report"] },
-  ],
   faq: [
-    ["Do you guarantee Google rankings?", "No, and be careful with anyone who does. We build the page structure, content and tracking that give you a fair chance, and we report real enquiries each month."],
-    ["Who owns the website and domain?", "You do. The domain is registered in your name and you get the code and logins at handover."],
-    ["How long does a build take?", "Launch usually takes 1 to 2 weeks and Growth 2 to 4 weeks, once we have your services, photos and contact details."],
-    ["Do you work from the UAE?", "We are a remote studio. We work with UAE businesses online and over WhatsApp."],
-    ["Can the site be in Arabic as well?", "Yes, as an add-on. The scope and price are agreed in writing before we start."],
+    ["Which countries do you work with?", "FixLeads Studio is based operationally in India and works remotely with businesses in India and internationally. We welcome enquiries from businesses worldwide; project availability, language, payment and delivery arrangements are confirmed before an engagement."],
+    ["What services can you help with?", "Our services span website design and development, SEO, digital marketing and lead generation, social media management, branding and creative design, and AI-enabled business automation. The exact deliverables are tailored to your goals."],
+    ["Do you publish fixed prices on the website?", "No. We currently work on a quotation basis. After understanding your goals, scope, requirements and timeline, we provide a proposal for review. Website pricing may be introduced publicly in the future."],
+    ["Do you guarantee Google rankings or a specific number of leads?", "No. Search rankings, advertising performance and enquiries depend on competition, demand, budget, offer, reputation and other factors. We agree on measurable work and report what can be verified."],
+    ["Can you work with an existing website?", "Yes. Depending on the site and access available, we can review and improve an existing website or discuss a rebuild when that is the more practical option."],
+    ["How do we get started?", "Tell us about your business, target market and goals through the contact form or WhatsApp. We will review the information and discuss suitable next steps."],
   ],
 };
 export const wa = (t) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(t)}`;
