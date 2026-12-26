@@ -84,7 +84,18 @@ export default function Home() {
       <div className="wrap">
         <div className="section-heading"><div><p className="eyebrow">HOW WE WORK</p><h2>Clear communication from first conversation to delivery.</h2></div><p>We keep projects collaborative, practical and focused on the agreed outcomes.</p></div>
         <div className="home-photo-grid">
-          {steps.map(([n,title,desc])=><article className="home-photo-card" key={n}><div><span>{n} / {title.toUpperCase()}</span><h3>{desc}</h3></div></article>)}
+          {steps.map(([n,title,desc],i)=>{
+            const thumbnails = [
+              { src:"https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85", alt:"Business owners and a creative team discussing goals together" },
+              { src:"https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85", alt:"Team planning a project strategy on a meeting room board" },
+              { src:"https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85", alt:"Website designer working on a digital project at a laptop" },
+              { src:"https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85", alt:"Digital performance analytics displayed on a laptop" },
+            ];
+            return <article className="home-photo-card" key={n}>
+              <img src={thumbnails[i].src} alt={thumbnails[i].alt} width="900" height="650" loading="lazy" />
+              <div><span>{n} / {title.toUpperCase()}</span><h3>{desc}</h3></div>
+            </article>;
+          })}
         </div>
       </div>
     </section>
