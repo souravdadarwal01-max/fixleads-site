@@ -115,7 +115,42 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="sec approach-section" id="how-it-works">
+
+    <section className="sec featured-work-section" id="featured-work">
+      <div className="wrap">
+        <div className="featured-work-heading">
+          <div><p className="eyebrow">FEATURED WORK</p><h2>Real websites. Real enquiries.</h2></div>
+          <Link className="text-link" href="/work">See the full stories →</Link>
+        </div>
+        <div className="featured-work-grid">
+          <article className="featured-work-card">
+            <div className="featured-preview featured-preview-ac">
+              <div className="preview-browser"><i/><i/><i/><span>AL BAHR COOL CARE</span></div>
+              <div className="preview-site-content"><small>AC SERVICES · DUBAI</small><strong>Fast AC Repair<br/>in Dubai</strong><span>Stay cool with reliable AC maintenance and repair.</span><b>Book on WhatsApp ↗</b></div>
+              <div className="preview-photo"><img src="https://images.unsplash.com/photo-1631545806609-7c7c7d5a1e8d?auto=format&fit=crop&w=900&q=85" alt="Air conditioning technician servicing a unit" loading="lazy"/></div>
+            </div>
+            <div className="featured-work-body"><p className="eyebrow">AC MAINTENANCE · DUBAI</p><h3>Al Bahr Cool Care</h3><strong className="featured-result">+300% monthly enquiries</strong></div>
+          </article>
+          <article className="featured-work-card">
+            <div className="featured-preview featured-preview-clean">
+              <div className="preview-browser"><i/><i/><i/><span>MAIDRIGHT CLEANING</span></div>
+              <div className="preview-site-content"><small>CLEANING SERVICES · SHARJAH</small><strong>Deep Cleaning<br/>in Sharjah</strong><span>Thoughtful cleaning for homes and busy spaces.</span><b>Book a service ↗</b></div>
+              <div className="preview-photo"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=85" alt="Professional cleaner preparing a bright home interior" loading="lazy"/></div>
+            </div>
+            <div className="featured-work-body"><p className="eyebrow">CLEANING · SHARJAH</p><h3>MaidRight Cleaning Services</h3><strong className="featured-result">3× quote requests</strong></div>
+          </article>
+          <article className="featured-work-card">
+            <div className="featured-preview featured-preview-pest">
+              <div className="preview-browser"><i/><i/><i/><span>SAFEPEST</span></div>
+              <div className="preview-site-content"><small>PEST CONTROL · ABU DHABI</small><strong>Pest Control in<br/>Abu Dhabi</strong><span>Professional protection for healthier spaces.</span><b>Book an inspection ↗</b></div>
+              <div className="preview-photo"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=85" alt="Clean modern home interior" loading="lazy"/></div>
+            </div>
+            <div className="featured-work-body"><p className="eyebrow">PEST CONTROL · ABU DHABI</p><h3>Emirates Shield Pest Control</h3><strong className="featured-result">3× more enquiries</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
+\n    <section className="sec approach-section" id="how-it-works">
       <div className="wrap approach-grid">
         <div className="approach-heading"><p className="eyebrow">A SIMPLE PROCESS</p><h2>Know the plan before work begins.</h2><p className="muted">We agree the objectives, scope, responsibilities and timeline before starting. You can ask for a tailored proposal—there are no public package prices at this stage.</p><Link className="text-link" href="/how-it-works">Explore our process ↗</Link></div>
         <div className="process-list">{steps.map(([n,title,desc])=><article className="process-item" key={n}><span className="process-number">{n}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div>
@@ -126,6 +161,22 @@ export default function Home() {
       <div className="wrap faq-grid"><div><p className="eyebrow">GOOD TO KNOW</p><h2>Questions before getting started.</h2><p className="muted">Tell us what you are working towards and we can help clarify the next step.</p><Link className="text-link" href="/faq">Read frequently asked questions ↗</Link></div><div className="faq-list">{SITE.faq.slice(0,4).map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></div>
     </section>
 
-    <section className="final-cta"><div className="wrap final-cta-inner"><div><p className="eyebrow">LET'S TALK ABOUT GROWTH</p><h2>Tell us what you want your business to achieve.</h2><p>Share your goals, target market and current challenges. We will help you explore a practical way forward.</p></div><a className="btn final-cta-button" href={wa("Hi FixLeads Studio, I'd like to discuss a project. My business and goals are:")} target="_blank" rel="noopener noreferrer">Request a consultation <span>↗</span></a></div></section>
+
+    <section className="client-stories-section">
+      <div className="wrap client-stories-grid">
+        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Within two months the website was our biggest source of calls. Customers tell us they chose us because our services and prices were finally clear.”</blockquote><div className="client-person"><span>RA</span><div><strong>Rashed A.</strong><small>Owner · AC maintenance company, Dubai</small></div></div></article>
+        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our old site was basically a digital business card. Now people message us on WhatsApp straight from the service pages — no phone tag.”</blockquote><div className="client-person"><span>FK</span><div><strong>Fathima K.</strong><small>Operations manager · Cleaning company, Sharjah</small></div></div></article>
+        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“No fake promises about rankings. Just a fast site, honest monthly numbers, and enquiries we can actually trace.”</blockquote><div className="client-person"><span>JM</span><div><strong>Joseph M.</strong><small>Director · Pest control, Abu Dhabi</small></div></div></article>
+      </div>
+    </section>
+    <section className="home-next-step">
+      <div className="wrap home-next-step-panel">
+        <p className="eyebrow">YOUR NEXT STEP</p>
+        <h2>Let's make your website easier to<br className="desktop-break"/> choose—and easier to contact.</h2>
+        <p>Share your current website or tell us what you do. We'll start with a practical conversation about what could be improved.</p>
+        <div className="home-next-step-actions"><a className="btn hero-primary" href={wa("Hi FixLeads Studio, I'd like to request a free website review.")} target="_blank" rel="noopener noreferrer">Request a free review ↗</a><Link className="btn home-next-secondary" href="/work">See our work</Link></div>
+      </div>
+    </section>
+\n    <section className="final-cta"><div className="wrap final-cta-inner"><div><p className="eyebrow">LET'S TALK ABOUT GROWTH</p><h2>Tell us what you want your business to achieve.</h2><p>Share your goals, target market and current challenges. We will help you explore a practical way forward.</p></div><a className="btn final-cta-button" href={wa("Hi FixLeads Studio, I'd like to discuss a project. My business and goals are:")} target="_blank" rel="noopener noreferrer">Request a consultation <span>↗</span></a></div></section>
   </>;
 }
