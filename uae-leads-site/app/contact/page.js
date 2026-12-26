@@ -1,14 +1,22 @@
 import { MarketingCta, PageMetadataJsonLd } from "../components/MarketingShell";
-import { SITE } from "../../lib/site";
+import { SITE, wa } from "../../lib/site";
 import EnquiryForm from "../components/EnquiryForm";
 
 export const metadata = {
-  title: "Request a Website Quote | FixLeads Studio",
-  description: "Tell FixLeads Studio about your UAE service business and request a practical website design or local SEO quote.",
+  title: "Contact FixLeads Studio | Global Digital Growth Agency",
+  description: "Contact FixLeads Studio about website development, SEO, digital marketing, branding, social media or business automation in India and worldwide.",
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact FixLeads Studio", description: "Request a practical website review or quote for your UAE service business.", url: "/contact", type: "website", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "FixLeads Studio — web design and local SEO for UAE home-service businesses" }] },
+  openGraph: { title: "Contact FixLeads Studio", description: "Discuss a digital growth project for your business.", url: "/contact", type: "website", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "FixLeads Studio — global digital growth agency" }] },
 };
 
 export default function ContactPage() {
-  return <><PageMetadataJsonLd title="Contact FixLeads Studio" description="Request a website review or quote." path="/contact" /><section className="marketing-hero"><div className="wrap marketing-hero-grid"><div><p className="eyebrow">CONTACT · UAE SERVICE BUSINESSES</p><h1>Tell us what your website needs to do.</h1><p className="marketing-lead">Share your service, target areas and goals. We'll use the details to discuss a sensible starting scope—without promising instant rankings or guaranteed leads.</p><ul className="contact-points"><li>Website builds and improvements</li><li>Service-page structure and local SEO foundations</li><li>Written scope and clear next steps</li></ul></div><div className="contact-direct"><h2>Prefer to message us?</h2><p>You can contact us directly by email or WhatsApp.</p><a className="btn" href="https://wa.me/917023829009?text=Hi%20FixLeads%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20UAE%20service%20business." target="_blank" rel="noopener noreferrer">Message on WhatsApp ↗</a><p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p><small>Remote studio · UAE-focused service</small></div></div></section><section className="sec alt"><div className="wrap"><EnquiryForm /></div></section><MarketingCta title="Want to understand the process first?" text="See the steps, package starting prices and concept projects before deciding." /></>;
+  return <>
+    <PageMetadataJsonLd title="Contact FixLeads Studio" description="Discuss your digital growth project." path="/contact" />
+    <section className="marketing-hero"><div className="wrap marketing-hero-grid">
+      <div><p className="eyebrow">CONTACT · INDIA & WORLDWIDE</p><h1>Tell us what you want your business to achieve.</h1><p className="marketing-lead">Share your business, target country, audience and goals. We will use the details to discuss a practical scope and suitable next steps.</p><ul className="contact-points"><li>Website design and development</li><li>SEO and digital marketing</li><li>Social media, branding and creative</li><li>AI and business automation</li></ul></div>
+      <div className="contact-direct"><h2>Prefer to message us?</h2><p>Reach our team directly by email or WhatsApp.</p><a className="btn" href={wa("Hi FixLeads Studio, I'd like to discuss a project for my business.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp ↗</a><p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p><small>Based operationally in India · Remote delivery worldwide</small></div>
+    </div></section>
+    <section className="sec alt"><div className="wrap"><EnquiryForm /></div></section>
+    <MarketingCta title="Not sure which service you need?" text="Describe the business challenge. We can help you identify a sensible starting point." whatsappMessage="Hi FixLeads Studio, I'd like some guidance on the best digital service for my business. My challenge is:" />
+  </>;
 }
