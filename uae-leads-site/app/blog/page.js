@@ -63,10 +63,10 @@ const posts = [
 ];
 
 export const metadata = {
-  title: "Website Design & Local SEO Guides for UAE Businesses",
-  description: "Practical website design, pricing and local SEO guides for service businesses in Dubai and across the UAE.",
+  title: "Digital Growth Guides for Startups & Small Businesses | FixLeads Studio",
+  description: "Practical guides on websites, SEO, digital marketing and business growth. Includes selected UAE-specific resources from our earlier regional work.",
   alternates: { canonical: "/blog" },
-  openGraph: { title: "Website Design & Local SEO Guides for UAE Businesses | FixLeads Studio", description: "Practical website design, pricing and local SEO guides for service businesses in Dubai and across the UAE.", url: "/blog", type: "website", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "FixLeads Studio — web design and local SEO for UAE home-service businesses" }] },
+  openGraph: { title: "Digital Growth Guides | FixLeads Studio", description: "Practical guides on websites, SEO, digital marketing and business growth. Includes selected UAE-specific resources from our earlier regional work.", url: "/blog", type: "website", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "FixLeads Studio — global digital growth agency" }] },
 };
 
 export default function BlogIndex() {
@@ -75,15 +75,15 @@ export default function BlogIndex() {
       <div className="wrap marketing-hero-grid blog-index-hero-grid">
         <div className="blog-index-intro">
           <p className="cap">FIXLEADS STUDIO · INSIGHTS</p>
-          <h1>Practical growth guides for UAE service businesses</h1>
-          <p className="lead">Straightforward advice on websites, pricing and local visibility—without the jargon.</p>
+          <h1>Practical digital growth guides for ambitious businesses</h1>
+          <p className="lead">Straightforward advice on websites, search, marketing and business growth. Some existing articles focus on the UAE market.</p>
           <div className="blog-index-tags"><span>Website design</span><span>Local SEO</span><span>Business growth</span></div>
         </div>
         <img className="marketing-image" src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1200&q=85" alt="Website design displayed on a laptop, representing website content and digital learning" width="900" height="700" fetchPriority="high" />
       </div>
     </section>
     <section className="sec"><div className="wrap">
-      <div className="blog-list-heading"><div><p className="cap">THE LATEST GUIDE</p><h2>Ideas you can put into practice</h2></div><p>Clear, practical reading for owners of local service businesses.</p></div>
+      <div className="blog-list-heading"><div><p className="cap">THE LATEST GUIDE</p><h2>Ideas you can put into practice</h2></div><p>Useful resources for founders and small-business teams.</p></div>
       <div className="blog-grid">{posts.map(post => <article className="blog-card blog-featured-card" key={post.slug}>
         {post.image && <img className="blog-card-thumb" src={post.image} alt={post.imageAlt || ""} width="1200" height="630" loading="lazy" />}<div className="blog-card-content">
           <p className="blog-meta">{post.category} <span>·</span> {post.readTime}</p>
@@ -92,7 +92,7 @@ export default function BlogIndex() {
           <Link className="blog-read" href={`/blog/${post.slug}`}>Read the guide <span aria-hidden="true">→</span></Link>
         </div>
       </article>)}</div>
-      <div className="blog-cta"><h2>Want a clearer plan for your website?</h2><p>We can review your current website and share practical improvements for mobile enquiries and local SEO.</p><a className="btn" href={wa("Hi, I'd like a free website review.")}>Get a free website review</a></div>
+      <div className="blog-cta"><h2>Want a clearer plan for your digital growth?</h2><p>Tell us about your business goals and we can discuss a practical next step.</p><a className="btn" href={wa("Hi FixLeads Studio, I'd like to discuss a digital growth project.")}>Request a consultation</a></div>
     </div></section>
   </>;
 }
