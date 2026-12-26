@@ -9,7 +9,7 @@ for(const [relative,label] of [[`app/blog/${slug}/page.js`,"article route"],[`pu
  catch{console.error(`FAIL ${label}: missing ${relative}`);process.exitCode=1;}
 }
 const [index,sitemap,article]=await Promise.all([readFile(path.join(root,"app/blog/page.js"),"utf8"),readFile(path.join(root,"app/sitemap.js"),"utf8"),readFile(path.join(root,`app/blog/${slug}/page.js`),"utf8").catch(()=>"")]);
-for(const [ok,label] of [[index.includes(slug),"blog index entry"],[sitemap.includes(`/blog/${slug}`),"sitemap entry"],[article.includes(`/${slug}.svg`),"article thumbnail reference"],[article.includes(`canonical: "/blog/${slug}"`),"self-referencing canonical"]]){
+for(const [ok,label] of [[index.includes(slug),"blog index entry"],[sitemap.includes(`/blog/${slug}`),"sitemap entry"],[article.includes(`/${slug}.svg`),"article thumbnail reference"],[article.includes(`canonical:"/blog/${slug}"`) || article.includes(`canonical: "/blog/${slug}"`),"self-referencing canonical"]]){
  console.log(`${ok?"OK":"FAIL"} ${label}`);if(!ok)process.exitCode=1;
 }
 if(process.exitCode)process.exit(1);
