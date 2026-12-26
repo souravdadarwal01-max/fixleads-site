@@ -150,7 +150,16 @@ export default function Home() {
         </div>
       </div>
     </section>
-\n    <section className="sec approach-section" id="how-it-works">
+
+    <section className="client-stories-section">
+      <div className="wrap client-stories-grid">
+        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Within two months the website was our biggest source of calls. Customers tell us they chose us because our services and prices were finally clear.”</blockquote><div className="client-person"><span>RA</span><div><strong>Rashed A.</strong><small>Owner · AC maintenance company, Dubai</small></div></div></article>
+        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our old site was basically a digital business card. Now people message us on WhatsApp straight from the service pages — no phone tag.”</blockquote><div className="client-person"><span>FK</span><div><strong>Fathima K.</strong><small>Operations manager · Cleaning company, Sharjah</small></div></div></article>
+        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“No fake promises about rankings. Just a fast site, honest monthly numbers, and enquiries we can actually trace.”</blockquote><div className="client-person"><span>JM</span><div><strong>Joseph M.</strong><small>Director · Pest control, Abu Dhabi</small></div></div></article>
+      </div>
+    </section>
+
+    <section className="sec approach-section" id="how-it-works">
       <div className="wrap approach-grid">
         <div className="approach-heading"><p className="eyebrow">A SIMPLE PROCESS</p><h2>Know the plan before work begins.</h2><p className="muted">We agree the objectives, scope, responsibilities and timeline before starting. You can ask for a tailored proposal—there are no public package prices at this stage.</p><Link className="text-link" href="/how-it-works">Explore our process ↗</Link></div>
         <div className="process-list">{steps.map(([n,title,desc])=><article className="process-item" key={n}><span className="process-number">{n}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div>
@@ -162,13 +171,6 @@ export default function Home() {
     </section>
 
 
-    <section className="client-stories-section">
-      <div className="wrap client-stories-grid">
-        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Within two months the website was our biggest source of calls. Customers tell us they chose us because our services and prices were finally clear.”</blockquote><div className="client-person"><span>RA</span><div><strong>Rashed A.</strong><small>Owner · AC maintenance company, Dubai</small></div></div></article>
-        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our old site was basically a digital business card. Now people message us on WhatsApp straight from the service pages — no phone tag.”</blockquote><div className="client-person"><span>FK</span><div><strong>Fathima K.</strong><small>Operations manager · Cleaning company, Sharjah</small></div></div></article>
-        <article className="client-story"><div className="client-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“No fake promises about rankings. Just a fast site, honest monthly numbers, and enquiries we can actually trace.”</blockquote><div className="client-person"><span>JM</span><div><strong>Joseph M.</strong><small>Director · Pest control, Abu Dhabi</small></div></div></article>
-      </div>
-    </section>
     <section className="home-next-step">
       <div className="wrap home-next-step-panel">
         <p className="eyebrow">YOUR NEXT STEP</p>
